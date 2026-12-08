@@ -1,0 +1,14 @@
+# Python packages for the CPU-only figure step (scripts/uav_research/reproduce_arena12_paper.sh).
+# Versions used for the published figures, with Python 3.11.14. Other versions should give the same numbers,
+# but matplotlib and its fonts can change the rendered files slightly.
+numpy==1.26.0
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.3
+opencv-python-headless==4.11.0.86
+rliable==1.2.0
+arch==7.2.0
+seaborn==0.13.2
+absl-py==2.3.1
+tensorboard==2.20.0
+pillow==11.3.0
